@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/03/11 17:55:47.000.580,=D:\Embarcadero Delphi 12\Unit1.pas</Transaction>
+    <Transaction>2025/03/11 21:16:50.000.262,D:\Embarcadero Delphi 12\Unit1.dfm=D:\Embarcadero Delphi 12\Latifa.dfm</Transaction>
+    <Transaction>2025/03/11 21:16:50.000.262,D:\Embarcadero Delphi 12\Unit1.pas=D:\Embarcadero Delphi 12\Latifa.pas</Transaction>
+    <Transaction>2025/03/11 21:19:07.000.277,D:\Embarcadero Delphi 12\Project3.dproj=D:\Embarcadero Delphi 12\Project3.dproj</Transaction>
+    <Transaction>2025/03/12 00:30:25.000.778,D:\Embarcadero Delphi 12\Project3.dproj=D:\Embarcadero Delphi 12\solarsystemlatifah.dproj</Transaction>
+    <Transaction>2025/03/12 02:06:04.000.507,D:\Embarcadero Delphi 12\solarsystemlatifah.dproj=D:\Embarcadero Delphi 12\solarsystemlatifahh.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
